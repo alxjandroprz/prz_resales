@@ -50,14 +50,25 @@ footer{padding:45px 6% 25px;background:#050505;border-top:1px solid #222}.foot-t
 <div class="cart-panel" id="cartPanel" onclick="if(event.target===this)toggleCart()"><div class="cart"><div class="cart-head"><h2>Your cart</h2><button class="close" onclick="toggleCart()">×</button></div><div id="cartItems"></div><div class="cart-total"><span>Estimated subtotal</span><span id="subtotal">$0.00</span></div><p style="font-size:10px;color:#999;line-height:1.6">Prices and availability are confirmed by PRZ Resales before payment. This website does not collect payments.</p><button class="btn" onclick="checkout()">Send order on Instagram →</button></div></div>
 <script>
 const products=[
- {name:"Essential Hoodie",cat:"Clothing",price:40,desc:"Everyday streetwear · sample listing",mark:"PRZ<br>HOODIE"},
- {name:"Graphic Tee",cat:"Clothing",price:25,desc:"Graphic streetwear · sample listing",mark:"GRAPHIC<br>TEE"},
- {name:"Quarter Zip",cat:"Clothing",price:38,desc:"Clean everyday layer · sample listing",mark:"QUARTER<br>ZIP"},
- {name:"Matching Set",cat:"Clothing",price:65,desc:"Two-piece set · sample listing",mark:"MATCHING<br>SET"},
- {name:"Street Sneakers",cat:"Shoes",price:75,desc:"Footwear selection · sample listing",mark:"SNEAKERS"},
- {name:"Everyday Slides",cat:"Shoes",price:30,desc:"Casual footwear · sample listing",mark:"SLIDES"},
- {name:"Crossbody Bag",cat:"Accessories",price:35,desc:"Everyday accessory · sample listing",mark:"CROSSBODY"},
- {name:"Cap",cat:"Accessories",price:22,desc:"Headwear · sample listing",mark:"PRZ CAP"}
+ {name:"Alo Quarter Zip — Black",cat:"Clothing",price:60,desc:"Sizes available: Small, Medium",mark:"ALO<br>QUARTER ZIP"},
+ {name:"Alo Quarter Zip — Navy Blue",cat:"Clothing",price:60,desc:"Sizes available: Small, Medium, Large",mark:"ALO<br>QUARTER ZIP"},
+ {name:"Alo Crewneck — Black",cat:"Clothing",price:55,desc:"Sizes available: Small, Medium, Large",mark:"ALO<br>CREWNECK"},
+ {name:"Alo Crewneck — Grey",cat:"Clothing",price:55,desc:"Size available: Medium",mark:"ALO<br>CREWNECK"},
+
+ {name:"Supreme Set — Black",cat:"Clothing",price:110,desc:"Sizes available: Small (1), Medium (1)",mark:"SUPREME<br>SET"},
+ {name:"Supreme Set — Red",cat:"Clothing",price:110,desc:"Sizes available: Medium (1), Large (1)",mark:"SUPREME<br>SET"},
+ {name:"Supreme Set — Grey",cat:"Clothing",price:110,desc:"Sizes available: Small (1), Medium (1)",mark:"SUPREME<br>SET"},
+
+ {name:"Burberry Sweater — Black",cat:"Clothing",price:65,desc:"Long sleeve · Size: Small",mark:"BURBERRY<br>SWEATER"},
+ {name:"Burberry Sweater — White",cat:"Clothing",price:65,desc:"Long sleeve · Size: Small",mark:"BURBERRY<br>SWEATER"},
+
+ {name:"Essentials Hoodie — Dark Oatmeal",cat:"Clothing",price:60,desc:"Sizes available: XS, Small",mark:"ESSENTIALS<br>HOODIE"},
+ {name:"Essentials Hoodie — Light Oatmeal",cat:"Clothing",price:60,desc:"Sizes available: XS, Small",mark:"ESSENTIALS<br>HOODIE"},
+
+ {name:"Burberry x Bape Shirt — White",cat:"Clothing",price:35,desc:"Size available: Small",mark:"BURBERRY X<br>BAPE"},
+ {name:"Burberry x Bape Shirt — Black",cat:"Clothing",price:35,desc:"Size available: Small",mark:"BURBERRY X<br>BAPE"},
+
+ {name:"Burberry Slides — Black",cat:"Shoes",price:75,desc:"Size: US 9 / EU 42",mark:"BURBERRY<br>SLIDES"}
 ];
 let cart=[],filter="All";
 function money(n){return "$"+n.toFixed(2)}
