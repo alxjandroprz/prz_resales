@@ -49,26 +49,22 @@ footer{padding:45px 6% 25px;background:#050505;border-top:1px solid #222}.foot-t
 <footer><div class="foot-top"><div class="foot-brand">PRZ RESALES<small>WHOLESALE STREETWEAR &amp; BULK RESALE SUPPLY</small></div><div class="foot-links"><div><b>Shop</b><a href="#shop">All products</a><a href="#shop">Clothing</a><a href="#shop">Shoes</a><a href="#shop">Accessories</a></div><div><b>Help</b><a href="#how">How to order</a><a href="#bulk">Bulk pricing</a><a href="#contact">Contact</a></div><div><b>Follow</b><a href="https://instagram.com/prz_resales" target="_blank">@prz_resales ↗</a><a href="#contact">Cash / Cash App</a></div></div></div><div class="copyright"><span>© 2026 PRZ RESALES. ALL RIGHTS RESERVED.</span><span>LITTLE ROCK, ARKANSAS</span></div></footer>
 <div class="cart-panel" id="cartPanel" onclick="if(event.target===this)toggleCart()"><div class="cart"><div class="cart-head"><h2>Your cart</h2><button class="close" onclick="toggleCart()">×</button></div><div id="cartItems"></div><div class="cart-total"><span>Estimated subtotal</span><span id="subtotal">$0.00</span></div><p style="font-size:10px;color:#999;line-height:1.6">Prices and availability are confirmed by PRZ Resales before payment. This website does not collect payments.</p><button class="btn" onclick="checkout()">Send order on Instagram →</button></div></div>
 <script>
+
 const products=[
- {name:"Alo Quarter Zip — Black",cat:"Clothing",price:60,desc:"Sizes available: Small, Medium",mark:"ALO<br>QUARTER ZIP"},
- {name:"Alo Quarter Zip — Navy Blue",cat:"Clothing",price:60,desc:"Sizes available: Small, Medium, Large",mark:"ALO<br>QUARTER ZIP"},
- {name:"Alo Crewneck — Black",cat:"Clothing",price:55,desc:"Sizes available: Small, Medium, Large",mark:"ALO<br>CREWNECK"},
- {name:"Alo Crewneck — Grey",cat:"Clothing",price:55,desc:"Size available: Medium",mark:"ALO<br>CREWNECK"},
-
- {name:"Supreme Set — Black",cat:"Clothing",price:110,desc:"Sizes available: Small (1), Medium (1)",mark:"SUPREME<br>SET"},
- {name:"Supreme Set — Red",cat:"Clothing",price:110,desc:"Sizes available: Medium (1), Large (1)",mark:"SUPREME<br>SET"},
- {name:"Supreme Set — Grey",cat:"Clothing",price:110,desc:"Sizes available: Small (1), Medium (1)",mark:"SUPREME<br>SET"},
-
- {name:"Burberry Sweater — Black",cat:"Clothing",price:65,desc:"Long sleeve · Size: Small",mark:"BURBERRY<br>SWEATER"},
- {name:"Burberry Sweater — White",cat:"Clothing",price:65,desc:"Long sleeve · Size: Small",mark:"BURBERRY<br>SWEATER"},
-
- {name:"Essentials Hoodie — Dark Oatmeal",cat:"Clothing",price:60,desc:"Sizes available: XS, Small",mark:"ESSENTIALS<br>HOODIE"},
- {name:"Essentials Hoodie — Light Oatmeal",cat:"Clothing",price:60,desc:"Sizes available: XS, Small",mark:"ESSENTIALS<br>HOODIE"},
-
- {name:"Burberry x Bape Shirt — White",cat:"Clothing",price:35,desc:"Size available: Small",mark:"BURBERRY X<br>BAPE"},
- {name:"Burberry x Bape Shirt — Black",cat:"Clothing",price:35,desc:"Size available: Small",mark:"BURBERRY X<br>BAPE"},
-
- {name:"Burberry Slides — Black",cat:"Shoes",price:75,desc:"Size: US 9 / EU 42",mark:"BURBERRY<br>SLIDES"}
+ {name:"Alo Quarter Zip — Black",cat:"Clothing",price:60,desc:"Sizes available: Small, Medium",mark:"ALO<br>QUARTER ZIP",image:"IMG_3136.jpeg"},
+ {name:"Alo Quarter Zip — Navy Blue",cat:"Clothing",price:60,desc:"Sizes available: Small, Medium, Large",mark:"ALO<br>QUARTER ZIP",image:"IMG_3148.webp"},
+ {name:"Alo Crewneck — Black",cat:"Clothing",price:55,desc:"Sizes available: Small, Medium, Large",mark:"ALO<br>CREWNECK",image:"IMG_3137.jpeg"},
+ {name:"Alo Crewneck — Grey",cat:"Clothing",price:55,desc:"Size available: Medium",mark:"ALO<br>CREWNECK",image:"IMG_3147.webp"},
+ {name:"Supreme Set — Black",cat:"Clothing",price:110,desc:"Sizes available: Small (1), Medium (1)",mark:"SUPREME<br>SET",image:"IMG_3146.jpeg"},
+ {name:"Supreme Set — Red",cat:"Clothing",price:110,desc:"Sizes available: Medium (1), Large (1)",mark:"SUPREME<br>SET",image:"IMG_3146.jpeg"},
+ {name:"Supreme Set — Grey",cat:"Clothing",price:110,desc:"Sizes available: Small (1), Medium (1)",mark:"SUPREME<br>SET",image:"IMG_3146.jpeg"},
+ {name:"Burberry Sweater — Black",cat:"Clothing",price:65,desc:"Long sleeve · Size: Small",mark:"BURBERRY<br>SWEATER",image:"IMG_3145.jpeg"},
+ {name:"Burberry Sweater — White",cat:"Clothing",price:65,desc:"Long sleeve · Size: Small",mark:"BURBERRY<br>SWEATER",image:"IMG_3144.jpeg"},
+ {name:"Essentials Hoodie — Dark Oatmeal",cat:"Clothing",price:60,desc:"Sizes available: XS, Small",mark:"ESSENTIALS<br>HOODIE",image:"IMG_3139.jpeg"},
+ {name:"Essentials Hoodie — Light Oatmeal",cat:"Clothing",price:60,desc:"Sizes available: XS, Small",mark:"ESSENTIALS<br>HOODIE",image:"IMG_3140.webp"},
+ {name:"Burberry x Bape Shirt — Black",cat:"Clothing",price:35,desc:"Size available: Small",mark:"BURBERRY X<br>BAPE",image:"IMG_3141.jpeg"},
+ {name:"Burberry x Bape Shirt — White",cat:"Clothing",price:35,desc:"Size available: Small",mark:"BURBERRY X<br>BAPE",image:"IMG_3142.jpeg"},
+ {name:"Burberry Slides — Black",cat:"Shoes",price:75,desc:"Size: US 9 / EU 42",mark:"BURBERRY<br>SLIDES",image:"IMG_3138.jpeg"}
 ];
 let cart=[],filter="All";
 function money(n){return "$"+n.toFixed(2)}
